@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Volume Keys</string>
+    <string name="open_mixer">Open mixer</string>
+    <string name="stop">Stop</string>
+    <string name="channel">Floating controls</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#00725A</item>
+    </style>
+</resources>
