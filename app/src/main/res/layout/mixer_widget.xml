@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/open_mixer" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="center" android:background="@drawable/widget_surface"
+    android:minHeight="48dp" android:paddingHorizontal="8dp" android:orientation="horizontal"
+    android:contentDescription="@string/open_mixer">
+    <ImageView android:layout_width="24dp" android:layout_height="24dp"
+        android:src="@drawable/ic_keys" android:importantForAccessibility="no"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="8dp" android:text="@string/open_mixer"
+        android:textColor="#E5FFF2" android:textSize="14sp" android:fontFamily="sans-serif-medium"/>
+</LinearLayout>
